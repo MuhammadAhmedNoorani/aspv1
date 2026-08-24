@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asaani - Shop smarter. Sell easier. Grow with Asaani.</title>
+    <meta name="description" content="Asaani is a multi-vendor ecommerce and distribution platform connecting suppliers, distributors, sellers, and customers.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- 1. Top Announcement Bar -->
+    <div class="announcement-bar">
+        <div class="container announcement-inner">
+            <p>Shop smarter. Sell easier. Grow with Asaani.</p>
+            <a href="#" class="become-seller-link">Become a Seller</a>
+        </div>
+    </div>
+
+    <!-- 2. Main Header -->
+    <header class="main-header">
+        <div class="container header-inner">
+            <div class="logo">
+                <a href="#">
+                    <h1>Asaani</h1>
+                    <span class="logo-sub">Service Provider</span>
+                </a>
+            </div>
+            
+            <div class="search-container">
+                <form action="#" class="search-form">
+                    <input type="text" placeholder="Search products, brands & sellers..." class="search-input">
+                    <button type="submit" class="search-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+                </form>
+            </div>
+
+            <div class="header-actions">
+                <a href="#" class="sell-on-asaani">Sell on Asaani</a>
+                <a href="#" class="action-icon"><i class="fa-regular fa-user"></i> <span>Account</span></a>
+                <a href="#" class="action-icon"><i class="fa-regular fa-heart"></i> <span>Wishlist</span></a>
+                <a href="#" class="action-icon cart-icon"><i class="fa-solid fa-bag-shopping"></i> <span class="cart-count">0</span></a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. Category Navigation -->
+    <nav class="category-nav">
+        <div class="container nav-inner">
+            <div class="all-categories">
+                <i class="fa-solid fa-bars"></i> All Categories
+            </div>
+            <ul class="nav-links">
+                <li><a href="#">Grocery</a></li>
+                <li><a href="#">Food & Beverages</a></li>
+                <li><a href="#">Fashion</a></li>
+                <li><a href="#">Beauty</a></li>
+                <li><a href="#">Electronics</a></li>
+                <li><a href="#">Home & Living</a></li>
+                <li><a href="#">Health</a></li>
+                <li><a href="#">Kids</a></li>
+                <li><a href="#">Accessories</a></li>
+                <li><a href="#">Automotive</a></li>
+                <li><a href="#">More <i class="fa-solid fa-angle-down"></i></a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 4. Hero Banner Carousel -->
+    <section class="hero-carousel">
+        <div class="carousel-container" id="heroCarousel">
+            <!-- Slide 1 -->
+            <div class="slide active" style="background: linear-gradient(135deg, #003A2B 0%, #002219 100%);">
+                <div class="container slide-content">
+                    <div class="slide-text">
+                        <h2>Everything You Need.<br>All in One Asaani Place.</h2>
+                        <a href="#" class="btn btn-primary">Shop Now</a>
+                    </div>
+                    <div class="slide-image">
+                        <!-- Placeholder for generated image -->
+                        <img src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?auto=format&fit=crop&w=1600&q=80" alt="Asaani Marketplace" class="fallback-img">
+                    </div>
+                </div>
+            </div>
+            <!-- Slide 2 -->
+            <div class="slide" style="background: linear-gradient(135deg, #f5f5f5 0%, #e0e0e0 100%);">
+                <div class="container slide-content slide-light">
+                    <div class="slide-text">
+                        <h2 style="color: #003A2B;">Great Products.<br>Great Sellers. Great Deals.</h2>
+                        <a href="#" class="btn btn-secondary">Explore Products</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Slide 3 -->
+            <div class="slide" style="background: linear-gradient(135deg, #B08C5E 0%, #8c6a3e 100%);">
+                <div class="container slide-content">
+                    <div class="slide-text">
+                        <h2>Turn Your Products<br>Into Sales.</h2>
+                        <a href="#" class="btn btn-outline">Become a Seller</a>
+                    </div>
+                </div>
+            </div>
+            
+            <button class="carousel-btn prev-btn"><i class="fa-solid fa-chevron-left"></i></button>
+            <button class="carousel-btn next-btn"><i class="fa-solid fa-chevron-right"></i></button>
+            
+            <div class="pagination-dots">
+                <span class="dot active" data-slide="0"></span>
+                <span class="dot" data-slide="1"></span>
+                <span class="dot" data-slide="2"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Shop By Category -->
+    <section class="shop-by-category section-padding">
+        <div class="container">
+            <h2 class="section-title">Shop by Category</h2>
+            <div class="category-grid">
+                <a href="#" class="category-card">
+                    <div class="category-img-wrap"><img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=300&q=80" alt="Grocery" class="fallback-img"></div>
+                    <h3>Grocery</h3>
+                </a>
+                <a href="#" class="category-card">
+                    <div class="category-img-wrap"><img src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=300&q=80" alt="Fashion" class="fallback-img"></div>
+                    <h3>Fashion</h3>
+                </a>
+                <a href="#" class="category-card">
+                    <div class="category-img-wrap"><img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=300&q=80" alt="Beauty" class="fallback-img"></div>
+                    <h3>Beauty</h3>
+                </a>
+                <a href="#" class="category-card">
+                    <div class="category-img-wrap"><img src="https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=300&q=80" alt="Electronics" class="fallback-img"></div>
+                    <h3>Electronics</h3>
+                </a>
+                <a href="#" class="category-card">
+                    <div class="category-img-wrap"><img src="https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?auto=format&fit=crop&w=300&q=80" alt="Home & Living" class="fallback-img"></div>
+                    <h3>Home & Living</h3>
+                </a>
+                <a href="#" class="category-card">
+                    <div class="category-img-wrap"><img src="https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=300&q=80" alt="Health" class="fallback-img"></div>
+                    <h3>Health</h3>
+                </a>
+                <a href="#" class="category-card">
+                    <div class="category-img-wrap"><img src="https://images.unsplash.com/photo-1519689680058-324335c77eba?auto=format&fit=crop&w=300&q=80" alt="Kids" class="fallback-img"></div>
+                    <h3>Kids</h3>
+                </a>
+                <a href="#" class="category-card">
+                    <div class="category-img-wrap"><img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=300&q=80" alt="Automotive" class="fallback-img"></div>
+                    <h3>Automotive</h3>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Top Sellers / Best Selling Products -->
+    <section class="top-sellers section-padding bg-light">
+        <div class="container">
+            <div class="section-header">
+                <div>
+                    <h2 class="section-title">Top Sellers</h2>
+                    <p class="section-subtitle">Discover products customers are loving right now.</p>
+                </div>
+                <a href="#" class="view-all">View All Top Sellers <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+            
+            <div class="product-carousel">
+                <!-- Product Card 1 -->
+                <div class="product-card">
+                    <div class="product-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1559525839-b184a4d698c7?auto=format&fit=crop&w=500&q=80" alt="Premium Coffee Blend" class="fallback-img">
+                        <span class="discount-badge">-15%</span>
+                        <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                        <div class="quick-add">
+                            <button class="btn btn-primary w-100">Quick Add</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h4 class="product-name">Premium Arabica Coffee Blend</h4>
+                        <div class="seller-info">
+                            <i class="fa-solid fa-store"></i> <span>Bean Masters</span>
+                            <i class="fa-solid fa-circle-check verify-badge" title="Verified Seller"></i>
+                        </div>
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                            <span class="review-count">(128)</span>
+                        </div>
+                        <div class="price-wrap">
+                            <span class="current-price">Rs. 1,250</span>
+                            <span class="old-price">Rs. 1,470</span>
+                        </div>
+                        <button class="btn btn-outline-primary add-to-cart-btn"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product Card 2 -->
+                <div class="product-card">
+                    <div class="product-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&w=500&q=80" alt="Wireless Earbuds" class="fallback-img">
+                        <span class="discount-badge">-20%</span>
+                        <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                        <div class="quick-add">
+                            <button class="btn btn-primary w-100">Quick Add</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h4 class="product-name">ProSound Wireless Earbuds v2</h4>
+                        <div class="seller-info">
+                            <i class="fa-solid fa-store"></i> <span>Tech Haven</span>
+                            <i class="fa-solid fa-circle-check verify-badge" title="Verified Seller"></i>
+                        </div>
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+                            <span class="review-count">(84)</span>
+                        </div>
+                        <div class="price-wrap">
+                            <span class="current-price">Rs. 3,500</span>
+                            <span class="old-price">Rs. 4,375</span>
+                        </div>
+                        <button class="btn btn-outline-primary add-to-cart-btn"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product Card 3 -->
+                <div class="product-card">
+                    <div class="product-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?auto=format&fit=crop&w=500&q=80" alt="Organic Skincare Set" class="fallback-img">
+                        <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                        <div class="quick-add">
+                            <button class="btn btn-primary w-100">Quick Add</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h4 class="product-name">Organic Glow Skincare Bundle</h4>
+                        <div class="seller-info">
+                            <i class="fa-solid fa-store"></i> <span>Nature's Best</span>
+                            <i class="fa-solid fa-circle-check verify-badge" title="Verified Seller"></i>
+                        </div>
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            <span class="review-count">(342)</span>
+                        </div>
+                        <div class="price-wrap">
+                            <span class="current-price">Rs. 2,800</span>
+                        </div>
+                        <button class="btn btn-outline-primary add-to-cart-btn"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product Card 4 -->
+                <div class="product-card">
+                    <div class="product-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=500&q=80" alt="Men's Casual Watch" class="fallback-img">
+                        <span class="discount-badge">-10%</span>
+                        <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                        <div class="quick-add">
+                            <button class="btn btn-primary w-100">Quick Add</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h4 class="product-name">Minimalist Men's Leather Watch</h4>
+                        <div class="seller-info">
+                            <i class="fa-solid fa-store"></i> <span>Timepiece Hub</span>
+                            <i class="fa-solid fa-circle-check verify-badge" title="Verified Seller"></i>
+                        </div>
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i><i class="fa-regular fa-star"></i>
+                            <span class="review-count">(56)</span>
+                        </div>
+                        <div class="price-wrap">
+                            <span class="current-price">Rs. 1,890</span>
+                            <span class="old-price">Rs. 2,100</span>
+                        </div>
+                        <button class="btn btn-outline-primary add-to-cart-btn"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. New Arrivals + Promotional Banner -->
+    <section class="new-arrivals section-padding">
+        <div class="container new-arrivals-grid">
+            <div class="promo-banner-side">
+                <div class="promo-content">
+                    <h2>Fresh Finds Have Arrived</h2>
+                    <p>Discover products from new sellers and brands.</p>
+                    <a href="#" class="btn btn-secondary mt-3">Shop New Arrivals</a>
+                </div>
+            </div>
+            
+            <div class="new-products-area">
+                <h3 class="mb-4">New Arrivals</h3>
+                <div class="product-grid-small">
+                    <!-- Sm Product 1 -->
+                    <div class="product-card">
+                        <div class="product-img-wrap">
+                            <img src="https://images.unsplash.com/photo-1575311373937-040b8e1fd5b6?auto=format&fit=crop&w=400&q=80" alt="Product" class="fallback-img">
+                            <span class="discount-badge new-badge">NEW</span>
+                            <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                        </div>
+                        <div class="product-info">
+                            <h4 class="product-name">Smart Fitness Tracker Band</h4>
+                            <div class="seller-info">
+                                <i class="fa-solid fa-store"></i> <span>ElectroFit</span>
+                            </div>
+                            <div class="price-wrap">
+                                <span class="current-price">Rs. 4,200</span>
+                            </div>
+                            <button class="btn btn-outline-primary add-to-cart-btn"><i class="fa-solid fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+                    <!-- Sm Product 2 -->
+                    <div class="product-card">
+                        <div class="product-img-wrap">
+                            <img src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=400&q=80" alt="Product" class="fallback-img">
+                            <span class="discount-badge new-badge">NEW</span>
+                            <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                        </div>
+                        <div class="product-info">
+                            <h4 class="product-name">Ceramic Coffee Mug Set</h4>
+                            <div class="seller-info">
+                                <i class="fa-solid fa-store"></i> <span>Home Essentials</span>
+                            </div>
+                            <div class="price-wrap">
+                                <span class="current-price">Rs. 1,500</span>
+                            </div>
+                            <button class="btn btn-outline-primary add-to-cart-btn"><i class="fa-solid fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+                    <!-- Sm Product 3 -->
+                    <div class="product-card">
+                        <div class="product-img-wrap">
+                            <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=400&q=80" alt="Product" class="fallback-img">
+                            <span class="discount-badge new-badge">NEW</span>
+                            <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                        </div>
+                        <div class="product-info">
+                            <h4 class="product-name">Vitamin C Face Serum</h4>
+                            <div class="seller-info">
+                                <i class="fa-solid fa-store"></i> <span>Glow Up</span>
+                            </div>
+                            <div class="price-wrap">
+                                <span class="current-price">Rs. 2,100</span>
+                            </div>
+                            <button class="btn btn-outline-primary add-to-cart-btn"><i class="fa-solid fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Featured Products -->
+    <section class="featured-products section-padding bg-light">
+        <div class="container">
+            <h2 class="section-title text-center">Featured Products</h2>
+            
+            <div class="filter-tabs">
+                <button class="tab-btn active">All</button>
+                <button class="tab-btn">Best Sellers</button>
+                <button class="tab-btn">New Arrivals</button>
+                <button class="tab-btn">Deals</button>
+                <button class="tab-btn">Trending</button>
+                <button class="tab-btn">Under Rs. 999</button>
+            </div>
+            
+            <div class="product-grid-large mt-4">
+                <!-- Reusing product card structure to fill grid (8 cards) -->
+                <!-- 1 -->
+                <div class="product-card">
+                    <div class="product-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1505843490538-5133c6c7d0e1?auto=format&fit=crop&w=500&q=80" alt="Product" class="fallback-img">
+                        <span class="discount-badge">-5%</span>
+                        <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                        <div class="quick-add"><button class="btn btn-primary w-100">Quick Add</button></div>
+                    </div>
+                    <div class="product-info">
+                        <h4 class="product-name">Ergonomic Office Chair</h4>
+                        <div class="seller-info"><i class="fa-solid fa-store"></i> <span>FurniTech</span> <i class="fa-solid fa-circle-check verify-badge"></i></div>
+                        <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i> <span>(12)</span></div>
+                        <div class="price-wrap"><span class="current-price">Rs. 15,000</span> <span class="old-price">Rs. 15,790</span></div>
+                        <button class="btn btn-outline-primary add-to-cart-btn"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                </div>
+                <!-- 2 -->
+                <div class="product-card">
+                    <div class="product-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=500&q=80" alt="Product" class="fallback-img">
+                        <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                        <div class="quick-add"><button class="btn btn-primary w-100">Quick Add</button></div>
+                    </div>
+                    <div class="product-info">
+                        <h4 class="product-name">Men's Running Sneakers</h4>
+                        <div class="seller-info"><i class="fa-solid fa-store"></i> <span>ShoeZone</span> <i class="fa-solid fa-circle-check verify-badge"></i></div>
+                        <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i> <span>(89)</span></div>
+                        <div class="price-wrap"><span class="current-price">Rs. 4,500</span></div>
+                        <button class="btn btn-outline-primary add-to-cart-btn"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                </div>
+                <!-- 3 -->
+                <div class="product-card">
+                    <div class="product-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1585515320310-259814833e62?auto=format&fit=crop&w=500&q=80" alt="Product" class="fallback-img">
+                        <span class="discount-badge">-30%</span>
+                        <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                        <div class="quick-add"><button class="btn btn-primary w-100">Quick Add</button></div>
+                    </div>
+                    <div class="product-info">
+                        <h4 class="product-name">Professional Blender 1000W</h4>
+                        <div class="seller-info"><i class="fa-solid fa-store"></i> <span>KitchenPro</span> <i class="fa-solid fa-circle-check verify-badge"></i></div>
+                        <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i> <span>(210)</span></div>
+                        <div class="price-wrap"><span class="current-price">Rs. 8,400</span> <span class="old-price">Rs. 12,000</span></div>
+                        <button class="btn btn-outline-primary add-to-cart-btn"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                </div>
+                <!-- 4 -->
+                <div class="product-card">
+                    <div class="product-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=500&q=80" alt="Product" class="fallback-img">
+                        <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                        <div class="quick-add"><button class="btn btn-primary w-100">Quick Add</button></div>
+                    </div>
+                    <div class="product-info">
+                        <h4 class="product-name">100% Cotton Bed Sheet Set</h4>
+                        <div class="seller-info"><i class="fa-solid fa-store"></i> <span>ComfortLinens</span> <i class="fa-solid fa-circle-check verify-badge"></i></div>
+                        <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i> <span>(45)</span></div>
+                        <div class="price-wrap"><span class="current-price">Rs. 3,200</span></div>
+                        <button class="btn btn-outline-primary add-to-cart-btn"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-5">
+                <a href="#" class="btn btn-outline-primary btn-lg">Show More Products</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. Deals + Multi-Vendor Discovery -->
+    <section class="deals-vendors section-padding">
+        <div class="container">
+            <div class="deals-vendors-grid">
+                
+                <!-- Today's Deals -->
+                <div class="todays-deals">
+                    <div class="section-header">
+                        <h2 class="section-title">Today's Best Deals</h2>
+                        <span class="limited-badge"><i class="fa-regular fa-clock"></i> Limited Time</span>
+                    </div>
+                    
+                    <div class="deal-card-large">
+                        <div class="deal-img">
+                            <img src="https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=800&q=80" alt="Deal of the day" class="fallback-img">
+                            <div class="deal-tag">-40% OFF</div>
+                        </div>
+                        <div class="deal-info">
+                            <h3>Ultra HD Smart TV 55"</h3>
+                            <div class="seller-info"><i class="fa-solid fa-store"></i> <span>Vision Electronics</span></div>
+                            <div class="price-wrap">
+                                <span class="current-price">Rs. 85,000</span>
+                                <span class="old-price">Rs. 141,666</span>
+                            </div>
+                            <div class="deal-progress">
+                                <div class="progress-bar"><div class="progress" style="width: 75%"></div></div>
+                                <span class="progress-text">75% Claimed</span>
+                            </div>
+                            <button class="btn btn-primary w-100 mt-3">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Discover Stores -->
+                <div class="discover-stores">
+                    <div class="section-header">
+                        <h2 class="section-title">Discover Top Stores</h2>
+                        <a href="#" class="view-all">All Stores <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                    
+                    <div class="store-list">
+                        <!-- Store 1 -->
+                        <div class="store-card">
+                            <div class="store-header">
+                                <div class="store-logo"><i class="fa-solid fa-shop"></i></div>
+                                <div class="store-details">
+                                    <h4>Tech Haven <i class="fa-solid fa-circle-check verify-badge"></i></h4>
+                                    <div class="store-meta">
+                                        <span><i class="fa-solid fa-star text-accent"></i> 4.9</span>
+                                        <span>• 340 Products</span>
+                                    </div>
+                                </div>
+                                <a href="#" class="btn btn-sm btn-outline">Visit Store</a>
+                            </div>
+                            <div class="store-products-preview">
+                                <div class="preview-img"><img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?auto=format&fit=crop&w=150&q=80" alt="" class="fallback-img"></div>
+                                <div class="preview-img"><img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=150&q=80" alt="" class="fallback-img"></div>
+                                <div class="preview-img"><img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=150&q=80" alt="" class="fallback-img"></div>
+                            </div>
+                        </div>
+                        
+                        <!-- Store 2 -->
+                        <div class="store-card">
+                            <div class="store-header">
+                                <div class="store-logo"><i class="fa-solid fa-leaf"></i></div>
+                                <div class="store-details">
+                                    <h4>Nature's Best <i class="fa-solid fa-circle-check verify-badge"></i></h4>
+                                    <div class="store-meta">
+                                        <span><i class="fa-solid fa-star text-accent"></i> 4.7</span>
+                                        <span>• 125 Products</span>
+                                    </div>
+                                </div>
+                                <a href="#" class="btn btn-sm btn-outline">Visit Store</a>
+                            </div>
+                            <div class="store-products-preview">
+                                <div class="preview-img"><img src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?auto=format&fit=crop&w=150&q=80" alt="" class="fallback-img"></div>
+                                <div class="preview-img"><img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=150&q=80" alt="" class="fallback-img"></div>
+                                <div class="preview-img"><img src="https://images.unsplash.com/photo-1611078489935-0cb964de46d6?auto=format&fit=crop&w=150&q=80" alt="" class="fallback-img"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- New Section 1: Electronics & Gadgets -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Electronics & Gadgets</h2>
+                <a href="#" class="view-all">View All <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+            <div class="product-grid-large">
+                <div class="product-card">
+                    <div class="product-img-wrap"><img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?auto=format&fit=crop&w=500&q=80" alt="Smartwatch" class="fallback-img"><button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button><div class="quick-add"><button class="btn btn-primary w-100">Quick Add</button></div></div>
+                    <div class="product-info">
+                        <h4 class="product-name">Pro Smartwatch Series 5</h4>
+                        <div class="seller-info"><i class="fa-solid fa-store"></i> <span>Tech Haven</span></div>
+                        <div class="price-wrap"><span class="current-price">Rs. 12,500</span></div>
+                        <button class="btn btn-outline-primary add-to-cart-btn"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img-wrap"><img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?auto=format&fit=crop&w=500&q=80" alt="Headphones" class="fallback-img"><span class="discount-badge">-15%</span><button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button><div class="quick-add"><button class="btn btn-primary w-100">Quick Add</button></div></div>
+                    <div class="product-info">
+                        <h4 class="product-name">Noise Cancelling Headphones</h4>
+                        <div class="seller-info"><i class="fa-solid fa-store"></i> <span>Audio World</span></div>
+                        <div class="price-wrap"><span class="current-price">Rs. 18,000</span> <span class="old-price">Rs. 21,176</span></div>
+                        <button class="btn btn-outline-primary add-to-cart-btn"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img-wrap"><img src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=500&q=80" alt="Keyboard" class="fallback-img"><button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button><div class="quick-add"><button class="btn btn-primary w-100">Quick Add</button></div></div>
+                    <div class="product-info">
+                        <h4 class="product-name">Mechanical Gaming Keyboard</h4>
+                        <div class="seller-info"><i class="fa-solid fa-store"></i> <span>Gamer's Hub</span></div>
+                        <div class="price-wrap"><span class="current-price">Rs. 6,200</span></div>
+                        <button class="btn btn-outline-primary add-to-cart-btn"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img-wrap"><img src="https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?auto=format&fit=crop&w=500&q=80" alt="Laptop" class="fallback-img"><span class="discount-badge new-badge">NEW</span><button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button><div class="quick-add"><button class="btn btn-primary w-100">Quick Add</button></div></div>
+                    <div class="product-info">
+                        <h4 class="product-name">UltraSlim Creator Laptop 15"</h4>
+                        <div class="seller-info"><i class="fa-solid fa-store"></i> <span>Compute Experts</span></div>
+                        <div class="price-wrap"><span class="current-price">Rs. 185,000</span></div>
+                        <button class="btn btn-outline-primary add-to-cart-btn"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Section 2: Trending in Fashion -->
+    <section class="section-padding bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Trending in Fashion</h2>
+                <a href="#" class="view-all">View All <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+            <div class="product-grid-large">
+                <div class="product-card">
+                    <div class="product-img-wrap"><img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=500&q=80" alt="Fashion" class="fallback-img"><button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button><div class="quick-add"><button class="btn btn-primary w-100">Quick Add</button></div></div>
+                    <div class="product-info">
+                        <h4 class="product-name">Women's Summer Dress</h4>
+                        <div class="seller-info"><i class="fa-solid fa-store"></i> <span>Chic Boutique</span></div>
+                        <div class="price-wrap"><span class="current-price">Rs. 4,500</span></div>
+                        <button class="btn btn-outline-primary add-to-cart-btn"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img-wrap"><img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=500&q=80" alt="Jacket" class="fallback-img"><button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button><div class="quick-add"><button class="btn btn-primary w-100">Quick Add</button></div></div>
+                    <div class="product-info">
+                        <h4 class="product-name">Men's Leather Jacket</h4>
+                        <div class="seller-info"><i class="fa-solid fa-store"></i> <span>Urban Wear</span></div>
+                        <div class="price-wrap"><span class="current-price">Rs. 12,000</span></div>
+                        <button class="btn btn-outline-primary add-to-cart-btn"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img-wrap"><img src="https://images.unsplash.com/photo-1560343090-f0409e92791a?auto=format&fit=crop&w=500&q=80" alt="Shoes" class="fallback-img"><span class="discount-badge">-20%</span><button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button><div class="quick-add"><button class="btn btn-primary w-100">Quick Add</button></div></div>
+                    <div class="product-info">
+                        <h4 class="product-name">Casual Running Sneakers</h4>
+                        <div class="seller-info"><i class="fa-solid fa-store"></i> <span>Step Up</span></div>
+                        <div class="price-wrap"><span class="current-price">Rs. 5,600</span> <span class="old-price">Rs. 7,000</span></div>
+                        <button class="btn btn-outline-primary add-to-cart-btn"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img-wrap"><img src="https://images.unsplash.com/photo-1614161185128-eaf6fc202970?auto=format&fit=crop&w=500&q=80" alt="Bag" class="fallback-img"><button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button><div class="quick-add"><button class="btn btn-primary w-100">Quick Add</button></div></div>
+                    <div class="product-info">
+                        <h4 class="product-name">Designer Crossbody Bag</h4>
+                        <div class="seller-info"><i class="fa-solid fa-store"></i> <span>Luxury Looks</span></div>
+                        <div class="price-wrap"><span class="current-price">Rs. 8,900</span></div>
+                        <button class="btn btn-outline-primary add-to-cart-btn"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Section 3: Home & Living Essentials -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Home & Living Essentials</h2>
+                <a href="#" class="view-all">View All <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+            <div class="product-grid-large">
+                <div class="product-card">
+                    <div class="product-img-wrap"><img src="https://images.unsplash.com/photo-1540574163026-643ea20d25b5?auto=format&fit=crop&w=500&q=80" alt="Sofa" class="fallback-img"><span class="discount-badge">-10%</span><button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button><div class="quick-add"><button class="btn btn-primary w-100">Quick Add</button></div></div>
+                    <div class="product-info">
+                        <h4 class="product-name">Modern Lounge Chair</h4>
+                        <div class="seller-info"><i class="fa-solid fa-store"></i> <span>FurniTech</span></div>
+                        <div class="price-wrap"><span class="current-price">Rs. 24,000</span> <span class="old-price">Rs. 26,666</span></div>
+                        <button class="btn btn-outline-primary add-to-cart-btn"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img-wrap"><img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=500&q=80" alt="Decor" class="fallback-img"><button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button><div class="quick-add"><button class="btn btn-primary w-100">Quick Add</button></div></div>
+                    <div class="product-info">
+                        <h4 class="product-name">Ceramic Vases Set of 3</h4>
+                        <div class="seller-info"><i class="fa-solid fa-store"></i> <span>Artisan Decor</span></div>
+                        <div class="price-wrap"><span class="current-price">Rs. 3,500</span></div>
+                        <button class="btn btn-outline-primary add-to-cart-btn"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img-wrap"><img src="https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=500&q=80" alt="Bedding" class="fallback-img"><button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button><div class="quick-add"><button class="btn btn-primary w-100">Quick Add</button></div></div>
+                    <div class="product-info">
+                        <h4 class="product-name">Premium Cotton Bed Sheets</h4>
+                        <div class="seller-info"><i class="fa-solid fa-store"></i> <span>ComfortLinens</span></div>
+                        <div class="price-wrap"><span class="current-price">Rs. 4,200</span></div>
+                        <button class="btn btn-outline-primary add-to-cart-btn"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img-wrap"><img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=500&q=80" alt="Kitchen" class="fallback-img"><span class="discount-badge new-badge">NEW</span><button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button><div class="quick-add"><button class="btn btn-primary w-100">Quick Add</button></div></div>
+                    <div class="product-info">
+                        <h4 class="product-name">Non-Stick Cookware Set</h4>
+                        <div class="seller-info"><i class="fa-solid fa-store"></i> <span>KitchenPro</span></div>
+                        <div class="price-wrap"><span class="current-price">Rs. 15,500</span></div>
+                        <button class="btn btn-outline-primary add-to-cart-btn"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Section 4: Daily Groceries -->
+    <section class="section-padding bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Daily Groceries</h2>
+                <a href="#" class="view-all">View All <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+            <div class="product-grid-large">
+                <div class="product-card">
+                    <div class="product-img-wrap"><img src="https://images.unsplash.com/photo-1587049352847-81a56d773c1c?auto=format&fit=crop&w=500&q=80" alt="Groceries" class="fallback-img"><button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button><div class="quick-add"><button class="btn btn-primary w-100">Quick Add</button></div></div>
+                    <div class="product-info">
+                        <h4 class="product-name">Organic Apples (1kg)</h4>
+                        <div class="seller-info"><i class="fa-solid fa-store"></i> <span>Fresh Farms</span></div>
+                        <div class="price-wrap"><span class="current-price">Rs. 350</span></div>
+                        <button class="btn btn-outline-primary add-to-cart-btn"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img-wrap"><img src="https://images.unsplash.com/photo-1587049352851-8d4e89134a41?auto=format&fit=crop&w=500&q=80" alt="Groceries" class="fallback-img"><button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button><div class="quick-add"><button class="btn btn-primary w-100">Quick Add</button></div></div>
+                    <div class="product-info">
+                        <h4 class="product-name">Fresh Oranges (1kg)</h4>
+                        <div class="seller-info"><i class="fa-solid fa-store"></i> <span>Fresh Farms</span></div>
+                        <div class="price-wrap"><span class="current-price">Rs. 280</span></div>
+                        <button class="btn btn-outline-primary add-to-cart-btn"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img-wrap"><img src="https://images.unsplash.com/photo-1603048297172-c92544798d5e?auto=format&fit=crop&w=500&q=80" alt="Groceries" class="fallback-img"><button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button><div class="quick-add"><button class="btn btn-primary w-100">Quick Add</button></div></div>
+                    <div class="product-info">
+                        <h4 class="product-name">Premium Almonds (500g)</h4>
+                        <div class="seller-info"><i class="fa-solid fa-store"></i> <span>Nutri Foods</span></div>
+                        <div class="price-wrap"><span class="current-price">Rs. 1,200</span></div>
+                        <button class="btn btn-outline-primary add-to-cart-btn"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img-wrap"><img src="https://images.unsplash.com/photo-1608686207856-001b95cf60ca?auto=format&fit=crop&w=500&q=80" alt="Groceries" class="fallback-img"><span class="discount-badge">-5%</span><button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button><div class="quick-add"><button class="btn btn-primary w-100">Quick Add</button></div></div>
+                    <div class="product-info">
+                        <h4 class="product-name">Olive Oil Extra Virgin (1L)</h4>
+                        <div class="seller-info"><i class="fa-solid fa-store"></i> <span>Pure Essentials</span></div>
+                        <div class="price-wrap"><span class="current-price">Rs. 2,850</span> <span class="old-price">Rs. 3,000</span></div>
+                        <button class="btn btn-outline-primary add-to-cart-btn"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. Final Promotional Area & Footer -->
+    <section class="final-promo">
+        <div class="container">
+            <div class="promo-box">
+                <h2>Shop More. Discover More. Do More with Asaani.</h2>
+                <p>Your marketplace for products, sellers, suppliers and opportunities.</p>
+                <div class="promo-actions">
+                    <a href="#" class="btn btn-primary btn-lg">Start Shopping</a>
+                    <a href="#" class="btn btn-secondary btn-lg">Become a Seller</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                
+                <div class="footer-col brand-col">
+                    <a href="#" class="footer-logo">
+                        <h2>Asaani</h2>
+                        <span>Service Provider</span>
+                    </a>
+                    <p class="mt-3 text-light-gray">Asaani connects suppliers, distributors and sellers to customers and helps businesses sell their products through one marketplace.</p>
+                    <div class="social-links mt-4">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Customer</h3>
+                    <ul>
+                        <li><a href="#">My Account</a></li>
+                        <li><a href="#">Orders</a></li>
+                        <li><a href="#">Wishlist</a></li>
+                        <li><a href="#">Track Order</a></li>
+                        <li><a href="#">Help Center</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Shop</h3>
+                    <ul>
+                        <li><a href="#">All Products</a></li>
+                        <li><a href="#">Categories</a></li>
+                        <li><a href="#">Top Sellers</a></li>
+                        <li><a href="#">New Arrivals</a></li>
+                        <li><a href="#">Deals</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Business</h3>
+                    <ul>
+                        <li><a href="#">Sell on Asaani</a></li>
+                        <li><a href="#">Become a Supplier</a></li>
+                        <li><a href="#">Become a Distributor</a></li>
+                        <li><a href="#">Partner With Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Company</h3>
+                    <ul>
+                        <li><a href="#">About Asaani</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom mt-5">
+                <div class="newsletter">
+                    <h4>Subscribe to our Newsletter</h4>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button type="submit" class="btn btn-accent">Subscribe</button>
+                    </form>
+                </div>
+                
+                <div class="payment-trust mt-4">
+                    <div class="payment-icons">
+                        <i class="fa-brands fa-cc-visa"></i>
+                        <i class="fa-brands fa-cc-mastercard"></i>
+                        <i class="fa-brands fa-cc-paypal"></i>
+                    </div>
+                    <div class="trust-badges">
+                        <span><i class="fa-solid fa-shield-halved"></i> Secure Checkout</span>
+                        <span><i class="fa-solid fa-truck-fast"></i> Fast Delivery</span>
+                    </div>
+                </div>
+                
+                <div class="copyright mt-4">
+                    <p>&copy; 2026 Asaani Service Provider. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
